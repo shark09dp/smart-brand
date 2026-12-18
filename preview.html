@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marca Summa: prévia para aprovação</title>
+<meta name="claude:search" content="Prancha de aprovação da identidade visual de Summa ERP, SmartObra e SmartWeb. Mostra logomarcas em fundo claro, escuro e monocromático, favicons numa aba de navegador, ícones de app numa tela de celular, imagens de compartilhamento e a paleta de cores. Funciona como um brand book ou manual de marca.">
+<link rel="icon" href="summa-erp/favicon/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1120);--ink:light-dark(#0f172a,#e2e8f0);--mute:light-dark(#475569,#94a3b8);--line:light-dark(#e2e8f0,#1e293b);--card:light-dark(#f8fafc,#111827);--navy:#0f172a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,ui-sans-serif,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.1;margin:0 0 8px;letter-spacing:-.015em}
+h3{font-size:18px;margin:0 0 10px}
+p{margin:0 0 12px;max-width:70ch}
+.lead{color:var(--mute);font-size:17px}
+code{font-family:"Geist Mono",monospace;font-size:13px;overflow-wrap:anywhere}
+img{max-width:100%;display:block}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav div{display:flex;gap:18px;max-width:1240px;margin:auto;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--mute);text-decoration:none;font-size:14px;flex:none}
+html{scroll-padding-top:52px}
+.hero{background:var(--navy);color:#f1f5f9;background-image:linear-gradient(to right,rgb(255 255 255/.04) 1px,transparent 1px),linear-gradient(to bottom,rgb(255 255 255/.04) 1px,transparent 1px);background-size:40px 40px}
+.hero .lead{color:#94a3b8}
+.hero .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.trio{display:grid;gap:22px}
+.trio img{height:clamp(56px,8vw,88px);width:auto}
+.ask{display:inline-block;background:#f59e0b;color:#0f172a;font-weight:600;font-size:13px;padding:3px 10px;border-radius:99px;margin-bottom:14px}
+.prod{border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.tile{border-radius:12px;padding:22px;display:grid;place-items:center;min-height:150px;border:1px solid var(--line)}
+.tile.l{background:#fff}.tile.d{background:#0f172a;border-color:#0f172a}.tile.p{background:#f1f5f9}
+.tile img{max-height:96px;width:auto}
+.cap{font-size:13px;color:var(--mute);margin:6px 2px 0}
+.marks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:12px}
+.marks .tile{min-height:130px}.marks img{height:84px}
+/* aba do navegador */
+.browser{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.tabs{display:flex;gap:4px;padding:8px 8px 0;flex-wrap:wrap}
+.tabs.l{background:#dee1e6}.tabs.d{background:#202124}
+.tab{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:8px 8px 0 0;font-size:13px;min-width:0}
+.tabs.l .tab{background:#fff;color:#202124}.tabs.d .tab{background:#35363a;color:#e8eaed}
+.tab img{width:16px;height:16px;image-rendering:auto;flex:none}
+/* celular */
+.phone{background:linear-gradient(160deg,#1e3a5f,#0f172a 60%);border-radius:28px;padding:28px 22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 12px;max-width:380px}
+.app{display:grid;justify-items:center;gap:6px;font-size:12px;color:#fff;text-align:center}
+.app img{width:60px;height:60px;border-radius:14px}
+.app i{width:60px;height:60px;border-radius:14px;background:rgb(255 255 255/.14);display:block}
+.sizes{display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap}
+.sizes figure{margin:0;display:grid;justify-items:center;gap:6px;font-size:12px;color:var(--mute)}
+.pix{image-rendering:pixelated;border:1px solid var(--line)}
+.pal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.sw{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.sw b{display:block;height:72px}
+.sw div{padding:10px 12px;font-size:14px;display:grid}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px;align-items:start}
+.check{display:grid;gap:10px;padding:0;margin:0;list-style:none}
+.check li{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:12px 14px}
+@media(max-width:700px){.hero .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><div>
+<a href="#aprovar">O que aprovar</a><a href="#summa-erp">Summa ERP</a><a href="#smartobra">SmartObra</a><a href="#smartweb">SmartWeb</a><a href="#favicons">Favicons</a><a href="#apps">Ícones de app</a><a href="#social">Compartilhamento</a><a href="#cores">Cores e fonte</a>
+</div></nav>
+
+<header class="hero band">
+  <div class="in g">
+    <div>
+      <span class="ask">Prévia v1.0 para aprovação</span>
+      <h1>Um símbolo, três produtos</h1>
+      <p class="lead">O S de duas vigas isométricas dentro do hexágono. A viga de baixo, o hexágono, o navy e a fonte Geist são fixos; cada produto muda só a cor da viga de cima: ciano para o Summa ERP, âmbar para a SmartObra e violeta para a SmartWeb.</p>
+    </div>
+    <div class="trio">
+      <img src="summa-erp/svg/lockup-horizontal-dark.svg" alt="Summa ERP, gestão empresarial">
+      <img src="smartobra/svg/lockup-horizontal-dark.svg" alt="SmartObra, gestão de obras">
+      <img src="smartweb/svg/lockup-horizontal-dark.svg" alt="SmartWeb, soluções digitais">
+    </div>
+  </div>
+</header>
+
+<section class="band" id="aprovar">
+  <div class="in two">
+    <div>
+      <h2>Quatro decisões para fechar a v1.0</h2>
+      <p class="lead">Todos os arquivos desta página estão no repositório e são gerados por <code>npm run build</code> a partir de <code>scripts/config.mjs</code>. Trocar uma cor ou um texto e gerar de novo leva segundos.</p>
+    </div>
+    <ul class="check">
+      <li><b>1. Símbolo.</b> S de vigas isométricas no hexágono com dois nós, conforme as referências enviadas.</li>
+      <li><b>2. Nome e linha de apoio.</b> "Summa ERP · Gestão empresarial", "SmartObra · Gestão de obras" e "SmartWeb · Soluções digitais". A linha da SmartWeb é provisória.</li>
+      <li><b>3. Violeta para a SmartWeb.</b> O ciano e o âmbar vêm das suas referências; o violeta é proposta minha, para não colidir com verde (lucro) e vermelho (estouro).</li>
+      <li><b>4. Favicon simplificado.</b> Abaixo de 48 px o hexágono sai e as vigas engrossam, para o S continuar legível em 16 px.</li>
+    </ul>
+  </div>
+</section>
+
+<div id="produtos"></div>
+
+<section class="band prod" id="favicons">
+  <div class="in two">
+    <div>
+      <h2>Favicons em aba clara e escura</h2>
+      <p class="lead">Fundo navy próprio, para não sumir no tema escuro do navegador. O <code>favicon.ico</code> traz 16, 32 e 48 px; o <code>icon.svg</code> serve aos navegadores modernos.</p>
+      <div class="sizes" id="favsizes"></div>
+    </div>
+    <div class="browser">
+      <div class="tabs l" id="tabs-l"></div>
+      <div class="tabs d" id="tabs-d"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band prod" id="apps">
+  <div class="in two">
+    <div>
+      <h2>Ícones de app e PWA</h2>
+      <p class="lead">O <code>apple-icon.png</code> (180 px) é sangrado, porque o iOS arredonda sozinho. O <code>icon-maskable-512.png</code> mantém o símbolo dentro da zona segura de 80%, para o Android recortar em círculo ou gota sem cortar o S.</p>
+      <div class="sizes" id="appsizes"></div>
+    </div>
+    <div class="phone" id="phone"></div>
+  </div>
+</section>
+
+<section class="band prod" id="social">
+  <div class="in">
+    <h2>Imagem de compartilhamento (1200 × 630)</h2>
+    <p class="lead">Usada no WhatsApp, LinkedIn e Google quando alguém envia o link do site ou do ERP.</p>
+    <div class="grid" id="og"></div>
+  </div>
+</section>
+
+<section class="band prod" id="cores">
+  <div class="in">
+    <h2>Cores e fonte</h2>
+    <p class="lead">O ciano, o âmbar claro e o violeta claro são cores de símbolo: sobre branco, o texto usa o tom mais escuro indicado. Verde e vermelho ficam reservados a lucro e estouro de custo.</p>
+    <div class="pal" id="pal"></div>
+    <div class="two" style="margin-top:28px">
+      <div>
+        <h3>Geist: 600 nos nomes, 400 e 500 na interface</h3>
+        <p style="font-size:34px;font-weight:600;letter-spacing:-.02em;margin:0">Summa ERP</p>
+        <p style="font-size:17px">A fonte já é carregada pelo site e pelo ERP com next/font, então não acrescenta peso.</p>
+        <p style="font-family:'Geist Mono',monospace">OBR-2026-014 · R$ 1.284.530,00</p>
+      </div>
+      <div>
+        <h3>Regras rápidas</h3>
+        <ul>
+          <li>Área de proteção: metade da largura do hexágono em volta do lockup.</li>
+          <li>Tamanho mínimo: lockup com 120 px de largura; abaixo disso, use só o símbolo.</li>
+          <li>Não girar, distorcer, trocar a fonte, aplicar sombra ou degradê.</li>
+          <li>Cor de produto é identidade, nunca estado de tela.</li>
+        </ul>
+        <p class="lead" style="font-size:15px">Guia completo em <code>docs/GUIA_DE_MARCA.md</code>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+const P=[
+  {s:"summa-erp",n:"Summa ERP",t:"Marca-mãe. Login, sidebar, site comercial e rodapé de PDF."},
+  {s:"smartobra",n:"SmartObra",t:"Módulo de obras. Selo no menu, materiais de venda do módulo."},
+  {s:"smartweb",n:"SmartWeb",t:"Mesma família, com cor e nome próprios."}
+];
+const $=id=>document.getElementById(id);
+$("produtos").innerHTML=P.map(p=>`<section class="band prod" id="${p.s}"><div class="in">
+<h2>${p.n}</h2><p class="lead">${p.t}</p>
+<div class="grid">
+<div><div class="tile l"><img src="${p.s}/svg/lockup-horizontal.svg" alt="${p.n} em fundo claro"></div><p class="cap">lockup-horizontal.svg</p></div>
+<div><div class="tile d"><img src="${p.s}/svg/lockup-horizontal-dark.svg" alt="${p.n} em fundo escuro"></div><p class="cap">lockup-horizontal-dark.svg</p></div>
+<div><div class="tile l"><img src="${p.s}/svg/lockup-horizontal-mono.svg" alt="${p.n} monocromático"></div><p class="cap">lockup-horizontal-mono.svg · impressão P&amp;B</p></div>
+<div><div class="tile l"><img src="${p.s}/svg/lockup-vertical.svg" alt="${p.n} vertical" style="max-height:130px"></div><p class="cap">lockup-vertical.svg</p></div>
+</div>
+<div class="marks" style="margin-top:14px">
+${[["mark","l"],["mark-dark","d"],["mark-mono","l"],["mark-mono-white","d"],["symbol","l"],["symbol-dark","d"],["app-icon","p"]].map(([f,c])=>`<div><div class="tile ${c}"><img src="${p.s}/svg/${f}.svg" alt=""></div><p class="cap">${f}.svg</p></div>`).join("")}
+</div></div></section>`).join("");
+
+const tabs=P.map(p=>`<div class="tab"><img src="${p.s}/favicon/favicon-32.png" alt="">${p.n}</div>`).join("")+`<div class="tab"><img src="summa-erp/favicon/favicon-16.png" alt="">16 px real</div>`;
+$("tabs-l").innerHTML=tabs;$("tabs-d").innerHTML=tabs;
+$("favsizes").innerHTML=P.map(p=>`<figure><img class="pix" src="${p.s}/favicon/favicon-16.png" width="64" height="64" alt="">16 px ampliado</figure>`).join("")+`<figure><img src="summa-erp/favicon/favicon-16.png" width="16" height="16" alt="">real</figure><figure><img src="summa-erp/favicon/favicon-32.png" width="32" height="32" alt="">32 px</figure>`;
+$("appsizes").innerHTML=P.map(p=>`<figure><img src="${p.s}/favicon/apple-icon.png" width="90" height="90" style="border-radius:20px" alt="">apple-icon</figure><figure><img src="${p.s}/favicon/icon-maskable-512.png" width="90" height="90" style="border-radius:50%" alt="">maskable</figure>`).join("");
+const apps=[...P.map(p=>`<div class="app"><img src="${p.s}/favicon/icon-192.png" alt="">${p.n}</div>`)];
+for(let i=0;i<9;i++)apps.push(`<div class="app"><i></i>&nbsp;</div>`);
+$("phone").innerHTML=apps.join("");
+$("og").innerHTML=P.map(p=>`<div><img src="${p.s}/png/og-image.png" alt="Imagem de compartilhamento ${p.n}" style="border-radius:10px;width:100%"><p class="cap">${p.s}/png/og-image.png</p></div>`).join("");
+const C=[["#0F172A","Deep Navy","navy-900","Fundo de marca, texto, viga de baixo"],["#00A8E8","Ciano Summa","brand-400","Símbolo. Texto azul: #0369A1"],["#0284C7","Azul 600","brand-600","Botões e links ativos"],["#F59E0B","Âmbar SmartObra","smartobra","Símbolo. Texto: #D97706 / #B45309"],["#7C3AED","Violeta SmartWeb","smartweb","Símbolo e texto (5,7:1 no branco)"],["#64748B","Steel","steel","Texto secundário, linhas"],["#059669","Lucro","profit","Margem positiva, receita"],["#DC2626","Estouro","overrun","Estouro de custo, atraso"]];
+$("pal").innerHTML=C.map(c=>`<div class="sw"><b style="background:${c[0]}"></b><div><strong>${c[1]}</strong><code>${c[0]} · ${c[2]}</code><span class="cap" style="margin:2px 0 0">${c[3]}</span></div></div>`).join("");
+}
+</script>
+</body>
+</html>

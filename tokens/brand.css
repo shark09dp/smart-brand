@@ -1,0 +1,38 @@
+/* Tokens de marca para Tailwind v4. Gerado por scripts/build.mjs: edite scripts/config.mjs. */
+@theme {
+  --color-navy-950: #0B1120;
+  --color-navy-900: #0F172A;
+  --color-navy-800: #1E293B;
+
+  /* Summa ERP: ciano é gráfico; azul 600 para botões; azul 700 para texto */
+  --color-brand-50: #F0F9FF;
+  --color-brand-100: #E0F2FE;
+  --color-brand-200: #BAE6FD;
+  --color-brand-300: #7DD3FC;
+  --color-brand-400: #00A8E8;
+  --color-brand-500: #0EA5E9;
+  --color-brand-600: #0284C7;
+  --color-brand-700: #0369A1;
+  --color-brand-800: #075985;
+  --color-brand-900: #0C4A6E;
+
+  /* Cores de produto (identidade, nunca estado de tela) */
+  --color-summa-erp: #00A8E8;
+  --color-summa-erp-text: #0284C7;
+  --color-summa-erp-on-dark: #00A8E8;
+  --color-smartobra: #F59E0B;
+  --color-smartobra-text: #D97706;
+  --color-smartobra-on-dark: #F59E0B;
+  --color-smartweb: #7C3AED;
+  --color-smartweb-text: #7C3AED;
+  --color-smartweb-on-dark: #A78BFA;
+
+  /* Estados */
+  --color-steel: #64748B;
+  --color-profit: #059669;
+  --color-overrun: #DC2626;
+  --color-warning: #D97706;
+
+  --font-sans: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), "Geist Mono", ui-monospace, monospace;
+}
