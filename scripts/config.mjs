@@ -12,6 +12,8 @@ export const COLORS = {
   amber700: "#B45309",    // texto âmbar sobre branco
   violet: "#7C3AED",      // SmartWeb
   violet400: "#A78BFA",
+  pink: "#DB2777",        // SmartPost
+  pink400: "#F472B6",
   steel: "#64748B",
   line: "#CBD5E1",
   paper: "#F8FAFC",
@@ -41,5 +43,12 @@ export const PRODUCTS = [
     description: "Soluções digitais.",
     startUrl: "/",
     color: COLORS.violet, colorDark: COLORS.violet400, accentLight: COLORS.violet, accentDark: COLORS.violet400,
+  },
+  {
+    slug: "smartpost", name: "SmartPost", short: "SmartPost", a: "Smart", b: "Post",
+    tagline: "CONTEÚDO PROFISSIONAL",
+    description: "Criação e curadoria de conteúdo profissional para o Instagram.",
+    startUrl: "/",
+    color: COLORS.pink, colorDark: COLORS.pink400, accentLight: COLORS.pink, accentDark: COLORS.pink400,
   },
 ];

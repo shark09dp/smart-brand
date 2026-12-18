@@ -7,11 +7,12 @@
 | **Summa ERP** | Marca-mãe: o ERP (core obrigatório) | Ciano `#00A8E8` | Gestão empresarial |
 | **SmartObra** | Módulo de engenharia e obras do Summa ERP | Âmbar `#F59E0B` | Gestão de obras |
 | **SmartWeb** | Mesma família, nome e cor próprios | Violeta `#7C3AED` (no escuro, `#A78BFA`) | Soluções digitais *(provisória)* |
+| **SmartPost** | App de conteúdo para o Instagram | Rosa `#DB2777` (no escuro, `#F472B6`) | Conteúdo profissional |
 
 O que **nunca muda** entre produtos: a geometria do S, a viga inferior (navy no claro, branca no escuro), o hexágono, a fonte Geist e o navy `#0F172A`.
 O que **muda**: a cor da viga superior e do nó esquerdo, a segunda palavra do nome e a linha de apoio.
 
-Fiscal e financeiro fazem parte do core do Summa ERP e **não** ganham marca própria. Só recebe kit o que é vendido à parte. Para criar um módulo novo, adicione uma entrada em `scripts/config.mjs` com uma cor que não seja verde, vermelho nem amarelo-alerta (sugestões: rosa `#DB2777`, ciano-escuro `#0891B2`) e rode `npm run build`.
+Fiscal e financeiro fazem parte do core do Summa ERP e **não** ganham marca própria. Só recebe kit o que é vendido à parte. Para criar um módulo novo, adicione uma entrada em `scripts/config.mjs` com uma cor que não seja verde, vermelho nem amarelo-alerta (sugestão: ciano-escuro `#0891B2`) e rode `npm run build`.
 
 ## 2. O símbolo
 
@@ -44,6 +45,7 @@ O S é formado por duas vigas isométricas (ângulos de 30°, paralelas às face
 | Âmbar SmartObra | `#F59E0B` | `smartobra` | Símbolo; fundo com texto navy (8,3:1) | 2,2:1 ✗ só gráfico |
 | Âmbar texto | `#D97706` / `#B45309` | `smartobra-text` / `amber700` | "Obra" no lockup / texto corrido | 3,2:1 título · 5,0:1 ✓ |
 | Violeta SmartWeb | `#7C3AED` | `smartweb` | Símbolo e texto | 5,7:1 ✓ |
+| Rosa SmartPost | `#DB2777` | `smartpost` | Símbolo, botões com texto branco | 4,6:1 ✓ |
 | Steel | `#64748B` | `steel` | Texto secundário, linha de apoio | 4,8:1 ✓ |
 | Lucro | `#059669` | `profit` | Margem positiva, receita | 3,8:1 (texto ≥ 18 px) |
 | Estouro | `#DC2626` | `overrun` | Estouro de custo, atraso | 4,8:1 ✓ |

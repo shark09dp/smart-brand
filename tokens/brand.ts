@@ -12,6 +12,8 @@ export const brand = {
     "amber700": "#B45309",
     "violet": "#7C3AED",
     "violet400": "#A78BFA",
+    "pink": "#DB2777",
+    "pink400": "#F472B6",
     "steel": "#64748B",
     "line": "#CBD5E1",
     "paper": "#F8FAFC",
@@ -40,6 +42,13 @@ export const brand = {
       "colorDark": "#A78BFA",
       "textOnLight": "#7C3AED",
       "textOnDark": "#A78BFA"
+    },
+    "smartpost": {
+      "name": "SmartPost",
+      "color": "#DB2777",
+      "colorDark": "#F472B6",
+      "textOnLight": "#DB2777",
+      "textOnDark": "#F472B6"
     }
   }
 } as const;

@@ -12,6 +12,8 @@ COLORS = {
     "amber700": "#B45309",
     "violet": "#7C3AED",
     "violet400": "#A78BFA",
+    "pink": "#DB2777",
+    "pink400": "#F472B6",
     "steel": "#64748B",
     "line": "#CBD5E1",
     "paper": "#F8FAFC",
@@ -35,6 +37,11 @@ PRODUCTS = {
         "name": "SmartWeb",
         "color": "#7C3AED",
         "text": "#7C3AED"
+    },
+    "smartpost": {
+        "name": "SmartPost",
+        "color": "#DB2777",
+        "text": "#DB2777"
     }
 }
 

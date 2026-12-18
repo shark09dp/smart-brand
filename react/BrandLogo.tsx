@@ -1,5 +1,5 @@
 /**
- * Logo dos produtos Summa (Summa ERP, SmartObra, SmartWeb) em SVG nativo, sem dependências.
+ * Logo dos produtos Summa (Summa ERP, SmartObra, SmartWeb, SmartPost) em SVG nativo, sem dependências.
  *
  *   <BrandLogo product="summa-erp" />                          símbolo + nome, segue a cor do texto
  *   <BrandLogo product="smartobra" variant="symbol" size={24} /> só o S (sidebar, header)
@@ -11,12 +11,13 @@
  */
 import type { CSSProperties } from "react";
 
-export type BrandProduct = "summa-erp" | "smartobra" | "smartweb";
+export type BrandProduct = "summa-erp" | "smartobra" | "smartweb" | "smartpost";
 
 const PRODUCTS: Record<BrandProduct, { a: string; b: string; tagline: string; color: string; text: string }> = {
   "summa-erp": { a: "Summa", b: " ERP", tagline: "Gestão empresarial", color: "#00A8E8", text: "#0284C7" },
   smartobra: { a: "Smart", b: "Obra", tagline: "Gestão de obras", color: "#F59E0B", text: "#D97706" },
   smartweb: { a: "Smart", b: "Web", tagline: "Soluções digitais", color: "#7C3AED", text: "#7C3AED" },
+  smartpost: { a: "Smart", b: "Post", tagline: "Conteúdo profissional", color: "#DB2777", text: "#DB2777" },
 };
 
 const HEX = "50,3 90.7,26.5 90.7,73.5 50,97 9.3,73.5 9.3,26.5";

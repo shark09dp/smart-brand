@@ -1,8 +1,8 @@
 # smart-brand
 
-Identidade visual do **Summa ERP**, da **SmartObra** e da **SmartWeb**: logomarcas, ícones, favicons, manifesto PWA, tokens de cor e o componente React do logo. Esta é a fonte única dos arquivos de marca: o site e o ERP recebem cópias daqui, e ninguém edita esses arquivos dentro dos projetos.
+Identidade visual do **Summa ERP**, da **SmartObra**, da **SmartWeb** e do **SmartPost**: logomarcas, ícones, favicons, manifesto PWA, tokens de cor e o componente React do logo. Esta é a fonte única dos arquivos de marca: o site e o ERP recebem cópias daqui, e ninguém edita esses arquivos dentro dos projetos.
 
-> **Status: v1.0, aguardando aprovação.** Abra o `preview.html` para ver tudo aplicado.
+> **Status: v1.0 aprovada** e aplicada no site (smartweb), no Summa ERP e no SmartPost. Abra o `preview.html` para ver tudo aplicado.
 
 ## Prévia
 
@@ -16,7 +16,7 @@ git clone https://github.com/shark09dp/smart-brand.git
 ## O que tem aqui
 
 ```
-summa-erp/ smartobra/ smartweb/       um kit completo por produto
+summa-erp/ smartobra/ smartweb/ smartpost/   um kit completo por produto
   svg/
     lockup-horizontal[-dark|-mono|-mono-white].svg   símbolo + nome (texto em contorno)
     lockup-vertical[-dark].svg
@@ -59,4 +59,4 @@ Para mudar uma cor, um nome ou uma linha de apoio, edite `scripts/config.mjs`, r
 
 ## Uso da marca
 
-Os nomes Summa ERP, SmartObra e SmartWeb e seus símbolos são marcas dos seus titulares. O repositório é público para facilitar o uso nos projetos, mas **isso não concede licença de uso da marca a terceiros**. Veja o [LICENSE.md](LICENSE.md).
+Os nomes Summa ERP, SmartObra, SmartWeb e SmartPost e seus símbolos são marcas dos seus titulares. O repositório é público para facilitar o uso nos projetos, mas **isso não concede licença de uso da marca a terceiros**. Veja o [LICENSE.md](LICENSE.md).
