@@ -40,8 +40,8 @@ No **site**, apague do `@theme` do `globals.css` a escala `--color-brand-*` anti
 
 No **ERP**, a escala `indigo-*` é sobrescrita em tempo de execução pela cor da empresa (`AppearanceProvider`). Troque a cor padrão, usada quando a empresa não escolheu uma, de índigo para `#0284C7`:
 
-- `frontend/src/modules/` → `DEFAULT_BRANDING.primary_color`
-- `backend/src/services/report_kit.py` → `DEFAULT_BRAND = "#0284C7"`
+- frontend: `services/settings.ts` (`DEFAULT_BRANDING`) e `components/ErpHeader.tsx`
+- backend: `report_kit.py` (`DEFAULT_BRAND`), `pdf_reports.py`, `proposal_xlsx.py`, `smartobra_proposal.py`, `api/settings_routes.py`, `purchasing.py` e `smartobra_portal.py` (`DEFAULT_PRIMARY`)
 
 > Isso muda a aparência das empresas que nunca escolheram uma cor. Avise os clientes antes de publicar.
 
@@ -85,9 +85,10 @@ O componente usa `currentColor` na viga inferior e no nome, então acompanha o t
 | Site: header e rodapé | `smartweb/src/components/layout/Logo.tsx` | Trocar o SVG provisório pelo `BrandLogo` |
 | ERP: login | `frontend/src/app/login/page.tsx` | Trocar o título em texto pelo lockup |
 | ERP: sidebar | `frontend/src/components/ErpSidebar.tsx` | Usar o `BrandLogo` só quando não há `logoSrc` |
-| ERP: telas públicas | `esqueci-senha`, `redefinir-senha`, `trocar-senha`, `verificar`, `cotacao` | Mesmo cabeçalho do login |
-| ERP: portal do cliente | `frontend/src/app/portal/layout.tsx` | Rodapé "Portal Summa ERP" (o cabeçalho segue com a marca do cliente) |
-| ERP: lixo do template | `frontend/public/{file,globe,next,vercel,window}.svg` | Apagar depois de tirar o uso em `src/app/page.tsx` |
+| ERP: telas públicas | `esqueci-senha`, `redefinir-senha`, `trocar-senha`, `verificar` | Mesmo cabeçalho do login |
+| ERP: painel master | `frontend/src/app/saas-admin/layout.tsx` | Símbolo branco no cabeçalho |
+| ERP: portal do cliente e cotação | `frontend/src/app/portal/`, `frontend/src/app/cotacao/` | **Não mexer**: essas telas mostram só a marca da construtora, sem o nome do produto |
+| ERP: lixo do template | `frontend/public/{file,globe,next,vercel,window}.svg` e `src/app/page.tsx` | Apagar os SVG; a raiz passa a redirecionar para `/erp` |
 
 ## 5. PDFs (ReportLab)
 

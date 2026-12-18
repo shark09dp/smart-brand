@@ -68,7 +68,9 @@ O ERP mostra a marca **do cliente** onde ele configurou uma (logo e cor na sideb
 
 - na tela de login e nas telas públicas (esqueci a senha, verificação, cotação);
 - na sidebar, só quando a empresa não enviou logo;
-- como assinatura discreta: "Gerado pelo Summa ERP" no rodapé de PDF e "Portal Summa ERP" no rodapé do portal.
+- como assinatura discreta: "Gerado pelo Summa ERP" no rodapé de PDF.
+
+O portal do cliente e a cotação do fornecedor **não** mostram o Summa: ali a marca é só a da construtora.
 
 ## 7. Não faça
 

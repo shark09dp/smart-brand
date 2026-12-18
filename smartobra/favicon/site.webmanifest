@@ -3,7 +3,7 @@
   "short_name": "SmartObra",
   "description": "Módulo de engenharia e obras do Summa ERP.",
   "lang": "pt-BR",
-  "start_url": "/erp/smartobra",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#0F172A",

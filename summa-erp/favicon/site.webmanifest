@@ -3,7 +3,7 @@
   "short_name": "Summa ERP",
   "description": "ERP para obras, arquitetura e gestão empresarial.",
   "lang": "pt-BR",
-  "start_url": "/erp",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#0F172A",

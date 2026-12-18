@@ -25,14 +25,14 @@ export const PRODUCTS = [
     slug: "summa-erp", name: "Summa ERP", short: "Summa ERP", a: "Summa", b: " ERP",
     tagline: "GESTÃO EMPRESARIAL",
     description: "ERP para obras, arquitetura e gestão empresarial.",
-    startUrl: "/erp",
+    startUrl: "/",
     color: COLORS.cyan, colorDark: COLORS.cyan, accentLight: COLORS.blue600, accentDark: COLORS.cyan,
   },
   {
     slug: "smartobra", name: "SmartObra", short: "SmartObra", a: "Smart", b: "Obra",
     tagline: "GESTÃO DE OBRAS",
     description: "Módulo de engenharia e obras do Summa ERP.",
-    startUrl: "/erp/smartobra",
+    startUrl: "/",
     color: COLORS.amber, colorDark: COLORS.amber, accentLight: COLORS.amber600, accentDark: COLORS.amber,
   },
   {

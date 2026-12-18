@@ -1,4 +1,4 @@
-"""Cores e geometria da marca para o backend (ReportLab). Gerado por scripts/build.mjs."""
+"""Cores e geometria da marca para o backend (ReportLab). Copiado de smart-brand/tokens/brand.py: não edite aqui."""
 
 COLORS = {
     "navy": "#0F172A",
