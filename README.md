@@ -30,6 +30,7 @@ summa-erp/ smartobra/ smartweb/ smartpost/   um kit completo por produto
     site.webmanifest
   png/
     lockups @2x, mark-1024, app-icon-1024, og-image (1200x630), email-header
+summa-erp/instagram/          foto de perfil, capas de destaque, logo e álbum do SmartPost
 tokens/
   brand.css    @theme do Tailwind v4
   brand.json   cores, produtos e geometria
@@ -40,9 +41,11 @@ react/
 scripts/
   config.mjs   cores, nomes e linhas de apoio: a única coisa que se edita à mão
   build.mjs    gera todos os arquivos acima
+  instagram.mjs  peças do Instagram do Summa ERP (chamado pelo build)
   sync.mjs     copia um kit para um projeto Next.js
 docs/
   GUIA_DE_MARCA.md   regras de uso
+  INSTAGRAM_SUMMA_ERP.md  bio, destaques, linha editorial e configuração no SmartPost
   INSTALACAO.md      como aplicar no site, no ERP, nos PDFs e nos e-mails
 preview.html         prancha de aprovação
 ```

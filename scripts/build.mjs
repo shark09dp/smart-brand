@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 import { Resvg } from "@resvg/resvg-js";
 import opentype from "opentype.js";
 import { NAVY, COLORS, PRODUCTS } from "./config.mjs";
+import { instagram } from "./instagram.mjs";
 
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -218,6 +219,7 @@ for (const p of PRODUCTS) {
   const og = ogImage(p);
   out(`${d}/png/og-image.png`, png(og, 1200));
   out(`${d}/svg/og-image.svg`, og);
+  instagram(p, { out, png, markGroup, tones, lockupV, lockupH });
   console.log(`✓ ${p.name}`);
 }
 
